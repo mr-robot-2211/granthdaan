@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-to-br from-royal-blue-900 via-royal-blue-800 to-royal-blue-900 text-royal-gold-100;
+    font-family: var(--font-playfair), serif;
+  }
+}
+
+@layer components {
+  .gradient-text {
+    @apply bg-gradient-to-r from-royal-gold-400 via-royal-gold-500 to-royal-gold-600 bg-clip-text text-transparent;
+  }
+  
+  .card-shadow {
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  }
+}
+
